@@ -47,7 +47,7 @@ importers:
     devDependencies:
       '@tsconfig/node20':
         specifier: ^20.1.2
-        version: 20.1.9
+        version: 20.1.11
       '@tsconfig/strictest':
         specifier: ^2.0.2
         version: 2.0.9
@@ -87,7 +87,7 @@ importers:
     devDependencies:
       '@tsconfig/node20':
         specifier: ^20.1.2
-        version: 20.1.9
+        version: 20.1.11
       '@tsconfig/strictest':
         specifier: ^2.0.2
         version: 2.0.9
@@ -955,8 +955,8 @@ packages:
   '@standard-schema/utils@0.3.0':
     resolution: {integrity: sha512-e7Mew686owMaPJVNNLs55PUvgz371nKgwsc4vxE49zsODpJEnxgxRo2y/OKrqueavXgZNMDVj3DdHFlaSAeU8g==}
 
-  '@tsconfig/node20@20.1.9':
-    resolution: {integrity: sha512-IjlTv1RsvnPtUcjTqtVsZExKVq+KQx4g5pCP5tI7rAs6Xesl2qFwSz/tPDBC4JajkL/MlezBu3gPUwqRHl+RIg==}
+  '@tsconfig/node20@20.1.11':
+    resolution: {integrity: sha512-QVKMhWQl38o/z1+O6xAFjpYhmUi6a/WLuCDiwKOmRSw8MaI/RrV7LwQAjl87cX0GUdu3c0kzmIsOaycXko+iHQ==}
 
   '@tsconfig/strictest@2.0.9':
     resolution: {integrity: sha512-CbwIySRXoGapLZYXqQHF15cg0wQImJa25Ynmubb7816vnHqTdQrmQlSbZxkJrrBusHLbF1kFbNVn8XtxmQ3EpQ==}
@@ -2855,7 +2855,7 @@ snapshots:
 
   '@standard-schema/utils@0.3.0': {}
 
-  '@tsconfig/node20@20.1.9': {}
+  '@tsconfig/node20@20.1.11': {}
 
   '@tsconfig/strictest@2.0.9': {}
 
