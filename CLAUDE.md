@@ -29,7 +29,7 @@ pnpm monorepo with two packages:
 
 ```bash
 # Install
-corepack enable && pnpm install
+npm install -g pnpm && pnpm install
 
 # Run tests (extractor only)
 pnpm --filter ./extractor test        # watch mode
@@ -53,7 +53,7 @@ node src/cli/{nordpool,stroem,fjernvarme,temperatur}.ts [DATE [DATE]]
 
 ## Tech stack
 
-- TypeScript 7 (strict), Node 24 (native TS type stripping — no enums, namespaces, or parameter properties)
+- TypeScript 7 (strict), Node 26 (native TS type stripping — no enums, namespaces, or parameter properties)
 - Use `.ts`/`.tsx` extensions in imports (not `.js`), use `type` keyword for type-only imports
 - pnpm 12 workspaces
 - React 19, Recharts 3, Vite 8
