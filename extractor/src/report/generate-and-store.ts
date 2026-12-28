@@ -13,7 +13,8 @@ export async function generateReportDataAndStore(data: Data) {
     await fs.writeFile(REPORT_FILE, content);
   });
 
-  if (MONTHLY_DETAILS_FILE) {
+  const monthlyDetailsFile = MONTHLY_DETAILS_FILE;
+  if (monthlyDetailsFile) {
     await withSpan("write-monthly-details", async (span) => {
       const payload = {
         stroemMeterNames: result.stroemMeterNames,
@@ -28,7 +29,7 @@ export async function generateReportDataAndStore(data: Data) {
         "  ",
       );
       span.setAttribute("bytes", Buffer.byteLength(content));
-      await fs.writeFile(MONTHLY_DETAILS_FILE, content);
+      await fs.writeFile(monthlyDetailsFile, content);
     });
   }
 }

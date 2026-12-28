@@ -5,3 +5,6 @@ injectWorkspacePackages: true
 packages:
   - extractor
   - report
+
+allowBuilds:
+  protobufjs: false
