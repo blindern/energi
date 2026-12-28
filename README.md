@@ -15,7 +15,7 @@ Se undermapper for mer detaljer.
 ## Lokal utvikling
 
 ```bash
-corepack enable
+npm install -g pnpm
 pnpm install
 scp -C root@fcos-3.nrec.foreningenbs.no:/var/mnt/data/energi-extractor/data.json extractor/data.json
 pnpm run --filter ./extractor generate-report

@@ -16,7 +16,7 @@
     "recharts": "^3.11.3"
   },
   "devDependencies": {
-    "@tsconfig/node24": "^24.0.6",
+    "@tsconfig/node26": "^26.0.2",
     "@tsconfig/strictest": "^2.0.9",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
