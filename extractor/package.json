@@ -8,28 +8,28 @@
     "./src/*": "./src/*"
   },
   "devDependencies": {
-    "@tsconfig/node20": "^20.1.2",
-    "@tsconfig/strictest": "^2.0.2",
-    "@types/jest": "^30.0.0",
+    "@tsconfig/node24": "^24.0.6",
+    "@tsconfig/strictest": "^2.0.9",
     "@types/node": "^24.0.0",
-    "@types/ramda": "^0.31.0",
-    "typescript": "^6.0.0",
-    "vitest": "^4.0.0"
+    "@types/ramda": "^0.32.0",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
   },
   "dependencies": {
-    "@js-temporal/polyfill": "^0.5.0",
-    "@opentelemetry/api": "^1.9.0",
-    "@opentelemetry/auto-instrumentations-node": "^0.69.0",
-    "@opentelemetry/exporter-metrics-otlp-proto": "^0.211.0",
-    "@opentelemetry/exporter-trace-otlp-proto": "^0.211.0",
-    "@opentelemetry/sdk-metrics": "^2.0.0",
-    "@opentelemetry/sdk-node": "^0.211.0",
-    "dotenv": "^17.0.0",
-    "pino": "^10.3.0",
-    "ramda": "^0.32.0",
-    "trendline": "^1.0.0"
+    "@js-temporal/polyfill": "^0.5.1",
+    "@opentelemetry/api": "^1.10.0",
+    "@opentelemetry/auto-instrumentations-node": "^0.85.0",
+    "@opentelemetry/exporter-metrics-otlp-proto": "^0.303.0",
+    "@opentelemetry/exporter-trace-otlp-proto": "^0.303.0",
+    "@opentelemetry/sdk-metrics": "^3.2.0",
+    "@opentelemetry/sdk-node": "^0.303.0",
+    "dotenv": "^18.0.10",
+    "pino": "^10.4.0",
+    "ramda": "^0.33.0",
+    "trendline": "^1.1.0"
   },
   "scripts": {
+    "typecheck": "tsc",
     "test": "vitest",
     "start": "node --import ./src/instrumentation.ts src/service/service.ts",
     "generate-report": "node src/report/cli.ts"

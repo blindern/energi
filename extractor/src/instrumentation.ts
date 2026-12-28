@@ -11,10 +11,12 @@ const endpoint =
 const sdk = new NodeSDK({
   serviceName: process.env["OTEL_SERVICE_NAME"] ?? "energi-extractor",
   traceExporter: new OTLPTraceExporter({ url: `${endpoint}/v1/traces` }),
-  metricReader: new PeriodicExportingMetricReader({
-    exporter: new OTLPMetricExporter({ url: `${endpoint}/v1/metrics` }),
-    exportIntervalMillis: 60_000,
-  }),
+  metricReaders: [
+    new PeriodicExportingMetricReader({
+      exporter: new OTLPMetricExporter({ url: `${endpoint}/v1/metrics` }),
+      exportIntervalMillis: 60_000,
+    }),
+  ],
   instrumentations: [getNodeAutoInstrumentations()],
 });
 

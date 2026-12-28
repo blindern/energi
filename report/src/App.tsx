@@ -414,7 +414,7 @@ function MonthlyData({
                   : `years.${year}.${field}`
               }
               name={year}
-              stroke={colors[idx % colors.length]}
+              stroke={colors[idx % colors.length]!}
               isAnimationActive={false}
               dot={false}
               legendType="plainline"
@@ -484,7 +484,7 @@ function MonthlyMeterData({
               type="monotone"
               dataKey={`years.${year}.stroemByMeter.${meterName}`}
               name={year}
-              stroke={colors[idx % colors.length]}
+              stroke={colors[idx % colors.length]!}
               isAnimationActive={false}
               dot={false}
               legendType="plainline"
