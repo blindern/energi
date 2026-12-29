@@ -19,6 +19,9 @@
     },
     {
       "matchUpdateTypes": [
+        "minor",
+        "patch",
+        "digest",
         "lockFileMaintenance"
       ],
       "automerge": true,
@@ -27,6 +30,7 @@
   ],
   "prCreation": "not-pending",
   "minimumReleaseAge": "3 days",
+  "minimumReleaseAgeBehaviour": "timestamp-optional",
   "prNotPendingHours": 74,
   "timezone": "Europe/Oslo"
 }
