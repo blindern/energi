@@ -121,6 +121,20 @@ const nettFastleddMaanedByMonth: Record<string, number | undefined> = {
   "2026-10": 433.33 * 1.25, // Assumption.
   "2026-11": 433.33 * 1.25, // Assumption.
   "2026-12": 433.33 * 1.25, // Assumption.
+  // 515 kr/mnd inkl. Enova-påslag (800 kr/år).
+  // https://www.elvia.no/siteassets/dokumenter/priser/2027/tariffblad-3_0-stor-naring-effekt-lavspent-2027.pdf
+  "2027-01": 448.33 * 1.25,
+  "2027-02": 448.33 * 1.25,
+  "2027-03": 448.33 * 1.25,
+  "2027-04": 448.33 * 1.25,
+  "2027-05": 448.33 * 1.25,
+  "2027-06": 448.33 * 1.25,
+  "2027-07": 448.33 * 1.25,
+  "2027-08": 448.33 * 1.25,
+  "2027-09": 448.33 * 1.25,
+  "2027-10": 448.33 * 1.25,
+  "2027-11": 448.33 * 1.25,
+  "2027-12": 448.33 * 1.25,
 };
 
 // https://www.celsio.no/fjernvarme-og-kjoling/
@@ -193,6 +207,19 @@ const fjernvarmeNettleiePerKwhByMonth: Record<string, number | undefined> = {
   "2026-10": 0.2773 * 1.25,
   "2026-11": 0.2773 * 1.25,
   "2026-12": 0.2773 * 1.25,
+  // Sats for 2027 er ikke publisert per 2027-01-01. Bruker 2026-satsen.
+  "2027-01": 0.2773 * 1.25, // Assumption.
+  "2027-02": 0.2773 * 1.25, // Assumption.
+  "2027-03": 0.2773 * 1.25, // Assumption.
+  "2027-04": 0.2773 * 1.25, // Assumption.
+  "2027-05": 0.2773 * 1.25, // Assumption.
+  "2027-06": 0.2773 * 1.25, // Assumption.
+  "2027-07": 0.2773 * 1.25, // Assumption.
+  "2027-08": 0.2773 * 1.25, // Assumption.
+  "2027-09": 0.2773 * 1.25, // Assumption.
+  "2027-10": 0.2773 * 1.25, // Assumption.
+  "2027-11": 0.2773 * 1.25, // Assumption.
+  "2027-12": 0.2773 * 1.25, // Assumption.
 };
 
 export function fjernvarmeRabatt(
@@ -472,6 +499,19 @@ export const energileddPerKwhByMonth: Record<string, number | undefined> = {
   "2026-10": 0.05 * 1.25, // Assumption.
   "2026-11": 0.05 * 1.25, // Assumption.
   "2026-12": 0.05 * 1.25, // Assumption.
+  // https://www.elvia.no/siteassets/dokumenter/priser/2027/tariffblad-3_0-stor-naring-effekt-lavspent-2027.pdf
+  "2027-01": 0.065 * 1.25,
+  "2027-02": 0.065 * 1.25,
+  "2027-03": 0.065 * 1.25,
+  "2027-04": 0.065 * 1.25,
+  "2027-05": 0.065 * 1.25,
+  "2027-06": 0.065 * 1.25,
+  "2027-07": 0.065 * 1.25,
+  "2027-08": 0.065 * 1.25,
+  "2027-09": 0.065 * 1.25,
+  "2027-10": 0.065 * 1.25,
+  "2027-11": 0.065 * 1.25,
+  "2027-12": 0.065 * 1.25,
 };
 
 // https://www.skatteetaten.no/bedrift-og-organisasjon/avgifter/saravgifter/om/elektrisk-kraft/
@@ -543,6 +583,19 @@ export const forbruksavgiftPerKwhByMonth: Record<string, number | undefined> = {
   "2026-10": 0.0713 * 1.25, // Assumption.
   "2026-11": 0.0713 * 1.25, // Assumption.
   "2026-12": 0.0713 * 1.25, // Assumption.
+  // https://www.elvia.no/nettleie/alt-om-nettleiepriser/store-bedrifter-over-100-000-kwh/
+  "2027-01": 0.0732 * 1.25,
+  "2027-02": 0.0732 * 1.25,
+  "2027-03": 0.0732 * 1.25,
+  "2027-04": 0.0732 * 1.25,
+  "2027-05": 0.0732 * 1.25,
+  "2027-06": 0.0732 * 1.25,
+  "2027-07": 0.0732 * 1.25,
+  "2027-08": 0.0732 * 1.25,
+  "2027-09": 0.0732 * 1.25,
+  "2027-10": 0.0732 * 1.25,
+  "2027-11": 0.0732 * 1.25,
+  "2027-12": 0.0732 * 1.25,
 };
 
 // https://www.elvia.no/nettleie/alt-om-nettleiepriser/store-bedrifter-over-100-000-kwh/
@@ -615,6 +668,20 @@ export const effektleddPerKwhByMonth: Record<string, number | undefined> = {
   "2026-10": 107.6 * 111 * 1.25, // Assumption (fjorårets topp).
   "2026-11": 115.2 * 111 * 1.25, // Assumption (fjorårets topp).
   "2026-12": 113.8 * 111 * 1.25, // Assumption (fjorårets topp).
+  // Prisjustering fra 1. januar: sommer 46 -> 52, vinter 111 -> 125 kr/kW.
+  // https://www.elvia.no/siteassets/dokumenter/priser/2027/tariffblad-3_0-stor-naring-effekt-lavspent-2027.pdf
+  "2027-01": 112.8 * 125 * 1.25, // Assumption (fjorårets topp).
+  "2027-02": 121.4 * 125 * 1.25, // Assumption (fjorårets topp).
+  "2027-03": 107.2 * 125 * 1.25, // Assumption (fjorårets topp).
+  "2027-04": 101.4 * 52 * 1.25, // Assumption (fjorårets topp).
+  "2027-05": 99.2 * 52 * 1.25, // Assumption (fjorårets topp).
+  "2027-06": 92.6 * 52 * 1.25, // Assumption (fjorårets topp).
+  "2027-07": 63 * 52 * 1.25, // Assumption (fjorårets topp).
+  "2027-08": 89.6 * 52 * 1.25, // Assumption (fjorårets topp).
+  "2027-09": 101.8 * 52 * 1.25, // Assumption (fjorårets topp).
+  "2027-10": 107.6 * 125 * 1.25, // Assumption (topp fra 2025).
+  "2027-11": 115.2 * 125 * 1.25, // Assumption (topp fra 2025).
+  "2027-12": 113.8 * 125 * 1.25, // Assumption (topp fra 2025).
 };
 
 // https://www.regjeringen.no/no/aktuelt/vil-forlenge-stromstotten-til-husholdninger-ut-2023/id2930621/
@@ -683,6 +750,18 @@ const priceSupportPercentByMonth: Record<string, number | undefined> = {
   "2026-10": 0.9,
   "2026-11": 0.9,
   "2026-12": 0.9,
+  "2027-01": 0.9,
+  "2027-02": 0.9,
+  "2027-03": 0.9,
+  "2027-04": 0.9,
+  "2027-05": 0.9,
+  "2027-06": 0.9,
+  "2027-07": 0.9,
+  "2027-08": 0.9,
+  "2027-09": 0.9,
+  "2027-10": 0.9,
+  "2027-11": 0.9,
+  "2027-12": 0.9,
 };
 
 // From 2025-12, subsidy (norgespris/strømstøtte) is capped per målepunkt per month
@@ -702,6 +781,11 @@ const norgesprisFrom: Record<string, string> = {
   "707057500051982349": "2025-10-24",
   "707057500058091327": "2025-10-31",
 };
+
+// Norgespris må bestilles på nytt hvert år. Antar at den fornyes fra 1. januar 2027.
+function getNorgesprisPerKwh(date: string) {
+  return (date < "2027" ? 0.4 : 0.45) * 1.25;
+}
 
 // Nordfløy lå på standard næringstariff (effekttrinn) frem til 17. april 2026,
 // da måleren ble flyttet over på samme lavspent uttak (effekttariff) som Gamle BS.
@@ -741,6 +825,18 @@ const nordfloyEffektleddByMonth: Record<string, number | undefined> = {
   "2026-10": 35.25 * 111 * 1.25, // Assumption (fjorårets topp).
   "2026-11": 38.9 * 111 * 1.25, // Assumption (fjorårets topp).
   "2026-12": 34.65 * 111 * 1.25, // Assumption (fjorårets topp).
+  "2027-01": 32.05 * 125 * 1.25, // Assumption (fjorårets topp).
+  "2027-02": 34.45 * 125 * 1.25, // Assumption (fjorårets topp).
+  "2027-03": 32.95 * 125 * 1.25, // Assumption (fjorårets topp).
+  "2027-04": 35.8 * 52 * 1.25, // Assumption (fjorårets topp).
+  "2027-05": 34.9 * 52 * 1.25, // Assumption (fjorårets topp).
+  "2027-06": 37.05 * 52 * 1.25, // Assumption (fjorårets topp).
+  "2027-07": 30.3 * 52 * 1.25, // Assumption (fjorårets topp).
+  "2027-08": 35.25 * 52 * 1.25, // Assumption (fjorårets topp).
+  "2027-09": 35.95 * 52 * 1.25, // Assumption (fjorårets topp).
+  "2027-10": 35.25 * 125 * 1.25, // Assumption (topp fra 2025).
+  "2027-11": 38.9 * 125 * 1.25, // Assumption (topp fra 2025).
+  "2027-12": 34.65 * 125 * 1.25, // Assumption (topp fra 2025).
 };
 
 // Norske offentlige helligdager 2025..2030. Bevegelige datoer beregnet
@@ -831,7 +927,8 @@ function getPriceSupportThreshold(yearMonth: string) {
   if (yearMonth < "2024") return 0.7;
   if (yearMonth < "2025") return 0.73;
   if (yearMonth < "2026") return 0.75;
-  return 0.77;
+  if (yearMonth < "2027") return 0.77;
+  return 0.79;
 }
 
 function getPriceSupportOfMonthPerKwh(
@@ -1014,7 +1111,9 @@ function calculateNordfloyStroemHourlyPrice(
     Strømstøtte: isNorgespris
       ? 0
       : -getPriceSupportOfHourPerKwh(yearMonth, spotpriceHourPerKwh),
-    Norgespris: isNorgespris ? 0.4 * 1.25 - spotpriceHourPerKwh : 0,
+    Norgespris: isNorgespris
+      ? getNorgesprisPerKwh(props.date) - spotpriceHourPerKwh
+      : 0,
   });
 
   if (
@@ -1091,7 +1190,9 @@ function calculateStroemHourlyPriceFrom2025Jan(props: {
     Strømstøtte: isNorgespris
       ? 0
       : -getPriceSupportOfHourPerKwh(yearMonth, spotpriceHourPerKwh),
-    Norgespris: isNorgespris ? 0.4 * 1.25 - spotpriceHourPerKwh : 0,
+    Norgespris: isNorgespris
+      ? getNorgesprisPerKwh(props.date) - spotpriceHourPerKwh
+      : 0,
   });
 
   if (
@@ -1175,7 +1276,9 @@ function calculateStroemHourlyPriceFrom2026Jan(props: {
     Strømstøtte: isNorgespris
       ? 0
       : -getPriceSupportOfHourPerKwh(yearMonth, spotpriceHourPerKwh),
-    Norgespris: isNorgespris ? 0.4 * 1.25 - spotpriceHourPerKwh : 0,
+    Norgespris: isNorgespris
+      ? getNorgesprisPerKwh(props.date) - spotpriceHourPerKwh
+      : 0,
   });
 
   if (
