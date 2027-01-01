@@ -878,66 +878,29 @@ function generateLastDaysTableReport(data: Data, indexedData: IndexedData) {
 }
 
 function createEt(data: ReturnType<typeof generateEnergyTemperatureReport>) {
+  const trendRows = data.filter(
+    (it) =>
+      it.temperature != null &&
+      it.power != null &&
+      it.temperature < trendlineTemperatureLowerThan
+  );
+
+  const trendBetween = (from: string, until: string) =>
+    createTrend(
+      trendRows.filter((it) => it.date >= from && it.date < until),
+      "temperature",
+      "power"
+    );
+
   return {
     rows: data,
-    linearAll: createTrend(
-      data.filter(
-        (it) =>
-          it.temperature != null &&
-          it.power != null &&
-          it.temperature < trendlineTemperatureLowerThan
-      ),
-      "temperature",
-      "power"
-    ),
-    linearH21V24: createTrend(
-      data
-        .filter(
-          (it) =>
-            it.temperature != null &&
-            it.power != null &&
-            it.temperature < trendlineTemperatureLowerThan
-        )
-        .filter((it) => it.date >= "2021-07" && it.date < "2024-07"),
-      "temperature",
-      "power"
-    ),
-    linearH24: createTrend(
-      data
-        .filter(
-          (it) =>
-            it.temperature != null &&
-            it.power != null &&
-            it.temperature < trendlineTemperatureLowerThan
-        )
-        .filter((it) => it.date >= "2024-07" && it.date < "2025"),
-      "temperature",
-      "power"
-    ),
-    linearV25: createTrend(
-      data
-        .filter(
-          (it) =>
-            it.temperature != null &&
-            it.power != null &&
-            it.temperature < trendlineTemperatureLowerThan
-        )
-        .filter((it) => it.date >= "2025-01" && it.date < "2025-07"),
-      "temperature",
-      "power"
-    ),
-    linearH25: createTrend(
-      data
-        .filter(
-          (it) =>
-            it.temperature != null &&
-            it.power != null &&
-            it.temperature < trendlineTemperatureLowerThan
-        )
-        .filter((it) => it.date >= "2025-07"),
-      "temperature",
-      "power"
-    ),
+    linearAll: createTrend(trendRows, "temperature", "power"),
+    linearH21V24: trendBetween("2021-07", "2024-07"),
+    linearH24: trendBetween("2024-07", "2025"),
+    linearV25: trendBetween("2025", "2025-07"),
+    linearH25: trendBetween("2025-07", "2026"),
+    linearV26: trendBetween("2026", "2026-07"),
+    linearH26: trendBetween("2026-07", "2027"),
   };
 }
 
