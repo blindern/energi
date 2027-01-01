@@ -81,6 +81,7 @@ const colors = [
   "#dc0ab4",
   "#b3d4ff",
   "#00bfa0",
+  "#8b4513",
 ];
 type ReportData = Awaited<ReturnType<typeof generateReportData>>;
 
@@ -824,8 +825,29 @@ function EnergyTemperature({ etData }: { etData: ReportData["et"] }) {
       fillOpacity: 0.4,
     },
     {
-      items: finalData.slice(0, -10).filter((it) => it.date >= "2025-07-01"),
+      items: finalData
+        .slice(0, -10)
+        .filter((it) => it.date >= "2025-07-01" && it.date < "2026-01-01"),
       color: "#FF6600",
+      fillOpacity: 0.4,
+    },
+    {
+      items: finalData
+        .slice(0, -10)
+        .filter((it) => it.date >= "2026-01-01" && it.date < "2026-07-01"),
+      color: "#9b19f5",
+      fillOpacity: 0.4,
+    },
+    {
+      items: finalData
+        .slice(0, -10)
+        .filter((it) => it.date >= "2026-07-01" && it.date < "2027-01-01"),
+      color: "#dc0ab4",
+      fillOpacity: 0.7,
+    },
+    {
+      items: finalData.slice(0, -10).filter((it) => it.date >= "2027-01-01"),
+      color: "#00bfa0",
       fillOpacity: 0.7,
     },
     {
@@ -932,12 +954,28 @@ function EnergyTemperature({ etData }: { etData: ReportData["et"] }) {
             data={trendData(etData.linearH25)}
             dataKey="power"
             stroke="#ff6600"
-            strokeOpacity={0.8}
-            strokeWidth={2}
+            strokeOpacity={0.5}
             name="H25"
             isAnimationActive={false}
           />
-          <Legend verticalAlign="top" height={40} />
+          <Line
+            data={trendData(etData.linearV26)}
+            dataKey="power"
+            stroke="#9b19f5"
+            strokeOpacity={0.5}
+            name="V26"
+            isAnimationActive={false}
+          />
+          <Line
+            data={trendData(etData.linearH26)}
+            dataKey="power"
+            stroke="#dc0ab4"
+            strokeOpacity={0.8}
+            strokeWidth={2}
+            name="H26"
+            isAnimationActive={false}
+          />
+          <Legend verticalAlign="top" />
         </ChartType>
       </ResponsiveContainer>
       <ul>
@@ -960,6 +998,16 @@ function EnergyTemperature({ etData }: { etData: ReportData["et"] }) {
           Høst 2025: forbruk = f(temperatur) ={" "}
           {roundTwoDec(etData.linearH25.slope)} * temperatur +{" "}
           {Math.round(etData.linearH25.yStart)}
+        </li>
+        <li>
+          Vår 2026: forbruk = f(temperatur) ={" "}
+          {roundTwoDec(etData.linearV26.slope)} * temperatur +{" "}
+          {Math.round(etData.linearV26.yStart)}
+        </li>
+        <li>
+          Høst 2026: forbruk = f(temperatur) ={" "}
+          {roundTwoDec(etData.linearH26.slope)} * temperatur +{" "}
+          {Math.round(etData.linearH26.yStart)}
         </li>
       </ul>
       <p>
